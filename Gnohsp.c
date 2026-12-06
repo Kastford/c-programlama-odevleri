@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <conio.h>
 
 int main(void)
 {
@@ -53,5 +54,6 @@ int main(void)
 
     printf("Ortalama:%d", hesap2);
 
+    getch() ;
     return 0;
 }
