@@ -1,4 +1,5 @@
 // X O Oyunu
+// coklu form - || && !
 
 #include <stdio.h>
 #include <conio.h>
@@ -6,20 +7,20 @@
 int main(void)
 {
     int kare;
-    char k1 = '1';
-    char k2 = '2';
-    char k3 = '3';
-    char k4 = '4';
-    char k5 = '5';
-    char k6 = '6';
-    char k7 = '7';
-    char k8 = '8';
-    char k9 = '9';
+    char k1 = ' ';
+    char k2 = ' ';
+    char k3 = ' ';
+    char k4 = ' ';
+    char k5 = ' ';
+    char k6 = ' ';
+    char k7 = ' ';
+    char k8 = ' ';
+    char k9 = ' ';
 
     printf("X oyuna başlar, sira X,O,X,O şeklinde girer, duz cizgi cizilebilecek sekilde 3 tane yanyana getiren kazanir\n");
     printf("Kare numaralari su sekildedir\n");
     // 1. hamle
-    printf(" %c | %c | %c \n---+---+---\n %c | %c | %c \n---+---+---\n %c | %c | %c \n", k1, k2, k3, k4, k5, k6, k7, k8, k9);
+    printf(" 1 | 2 | 3 \n---+---+---\n 4 | 5 | 6 \n---+---+---\n 7 | 8 | 9 \n");
     printf("1. Oyuncu (X) - Hangi kare (1-9): ");
     scanf("%d", &kare);
 
@@ -27,39 +28,39 @@ int main(void)
     {
         printf("Gecersiz kare");
     }
-    else if (kare == 1 && k1 == '1')
+    else if (kare == 1 && k1 == ' ')
     {
         k1 = 'X';
     }
-    else if (kare == 2 && k2 == '2')
+    else if (kare == 2 && k2 == ' ')
     {
         k2 = 'X';
     }
-    else if (kare == 3 && k3 == '3')
+    else if (kare == 3 && k3 == ' ')
     {
         k3 = 'X';
     }
-    else if (kare == 4 && k4 == '4')
+    else if (kare == 4 && k4 == ' ')
     {
         k4 = 'X';
     }
-    else if (kare == 5 && k5 == '5')
+    else if (kare == 5 && k5 == ' ')
     {
         k5 = 'X';
     }
-    else if (kare == 6 && k6 == '6')
+    else if (kare == 6 && k6 == ' ')
     {
         k6 = 'X';
     }
-    else if (kare == 7 && k7 == '7')
+    else if (kare == 7 && k7 == ' ')
     {
         k7 = 'X';
     }
-    else if (kare == 8 && k8 == '8')
+    else if (kare == 8 && k8 == ' ')
     {
         k8 = 'X';
     }
-    else if (kare == 9 && k9 == '9')
+    else if (kare == 9 && k9 == ' ')
     {
         k9 = 'X';
     }
@@ -78,39 +79,39 @@ int main(void)
     {
         printf("Gecersiz kare");
     }
-    else if (kare == 1 && k1 == '1')
+    else if (kare == 1 && k1 == ' ')
     {
         k1 = 'O';
     }
-    else if (kare == 2 && k2 == '2')
+    else if (kare == 2 && k2 == ' ')
     {
         k2 = 'O';
     }
-    else if (kare == 3 && k3 == '3')
+    else if (kare == 3 && k3 == ' ')
     {
         k3 = 'O';
     }
-    else if (kare == 4 && k4 == '4')
+    else if (kare == 4 && k4 == ' ')
     {
         k4 = 'O';
     }
-    else if (kare == 5 && k5 == '5')
+    else if (kare == 5 && k5 == ' ')
     {
         k5 = 'O';
     }
-    else if (kare == 6 && k6 == '6')
+    else if (kare == 6 && k6 == ' ')
     {
         k6 = 'O';
     }
-    else if (kare == 7 && k7 == '7')
+    else if (kare == 7 && k7 == ' ')
     {
         k7 = 'O';
     }
-    else if (kare == 8 && k8 == '8')
+    else if (kare == 8 && k8 == ' ')
     {
         k8 = 'O';
     }
-    else if (kare == 9 && k9 == '9')
+    else if (kare == 9 && k9 == ' ')
     {
         k9 = 'O';
     }
@@ -129,39 +130,39 @@ int main(void)
     {
         printf("Gecersiz kare");
     }
-    else if (kare == 1 && k1 == '1')
+    else if (kare == 1 && k1 == ' ')
     {
         k1 = 'X';
     }
-    else if (kare == 2 && k2 == '2')
+    else if (kare == 2 && k2 == ' ')
     {
         k2 = 'X';
     }
-    else if (kare == 3 && k3 == '3')
+    else if (kare == 3 && k3 == ' ')
     {
         k3 = 'X';
     }
-    else if (kare == 4 && k4 == '4')
+    else if (kare == 4 && k4 == ' ')
     {
         k4 = 'X';
     }
-    else if (kare == 5 && k5 == '5')
+    else if (kare == 5 && k5 == ' ')
     {
         k5 = 'X';
     }
-    else if (kare == 6 && k6 == '6')
+    else if (kare == 6 && k6 == ' ')
     {
         k6 = 'X';
     }
-    else if (kare == 7 && k7 == '7')
+    else if (kare == 7 && k7 == ' ')
     {
         k7 = 'X';
     }
-    else if (kare == 8 && k8 == '8')
+    else if (kare == 8 && k8 == ' ')
     {
         k8 = 'X';
     }
-    else if (kare == 9 && k9 == '9')
+    else if (kare == 9 && k9 == ' ')
     {
         k9 = 'X';
     }
@@ -180,39 +181,39 @@ int main(void)
     {
         printf("Gecersiz kare");
     }
-    else if (kare == 1 && k1 == '1')
+    else if (kare == 1 && k1 == ' ')
     {
         k1 = 'O';
     }
-    else if (kare == 2 && k2 == '2')
+    else if (kare == 2 && k2 == ' ')
     {
         k2 = 'O';
     }
-    else if (kare == 3 && k3 == '3')
+    else if (kare == 3 && k3 == ' ')
     {
         k3 = 'O';
     }
-    else if (kare == 4 && k4 == '4')
+    else if (kare == 4 && k4 == ' ')
     {
         k4 = 'O';
     }
-    else if (kare == 5 && k5 == '5')
+    else if (kare == 5 && k5 == ' ')
     {
         k5 = 'O';
     }
-    else if (kare == 6 && k6 == '6')
+    else if (kare == 6 && k6 == ' ')
     {
         k6 = 'O';
     }
-    else if (kare == 7 && k7 == '7')
+    else if (kare == 7 && k7 == ' ')
     {
         k7 = 'O';
     }
-    else if (kare == 8 && k8 == '8')
+    else if (kare == 8 && k8 == ' ')
     {
         k8 = 'O';
     }
-    else if (kare == 9 && k9 == '9')
+    else if (kare == 9 && k9 == ' ')
     {
         k9 = 'O';
     }
@@ -231,39 +232,39 @@ int main(void)
     {
         printf("Gecersiz kare");
     }
-    else if (kare == 1 && k1 == '1')
+    else if (kare == 1 && k1 == ' ')
     {
         k1 = 'X';
     }
-    else if (kare == 2 && k2 == '2')
+    else if (kare == 2 && k2 == ' ')
     {
         k2 = 'X';
     }
-    else if (kare == 3 && k3 == '3')
+    else if (kare == 3 && k3 == ' ')
     {
         k3 = 'X';
     }
-    else if (kare == 4 && k4 == '4')
+    else if (kare == 4 && k4 == ' ')
     {
         k4 = 'X';
     }
-    else if (kare == 5 && k5 == '5')
+    else if (kare == 5 && k5 == ' ')
     {
         k5 = 'X';
     }
-    else if (kare == 6 && k6 == '6')
+    else if (kare == 6 && k6 == ' ')
     {
         k6 = 'X';
     }
-    else if (kare == 7 && k7 == '7')
+    else if (kare == 7 && k7 == ' ')
     {
         k7 = 'X';
     }
-    else if (kare == 8 && k8 == '8')
+    else if (kare == 8 && k8 == ' ')
     {
         k8 = 'X';
     }
-    else if (kare == 9 && k9 == '9')
+    else if (kare == 9 && k9 == ' ')
     {
         k9 = 'X';
     }
@@ -290,39 +291,39 @@ int main(void)
     {
         printf("Gecersiz kare");
     }
-    else if (kare == 1 && k1 == '1')
+    else if (kare == 1 && k1 == ' ')
     {
         k1 = 'O';
     }
-    else if (kare == 2 && k2 == '2')
+    else if (kare == 2 && k2 == ' ')
     {
         k2 = 'O';
     }
-    else if (kare == 3 && k3 == '3')
+    else if (kare == 3 && k3 == ' ')
     {
         k3 = 'O';
     }
-    else if (kare == 4 && k4 == '4')
+    else if (kare == 4 && k4 == ' ')
     {
         k4 = 'O';
     }
-    else if (kare == 5 && k5 == '5')
+    else if (kare == 5 && k5 == ' ')
     {
         k5 = 'O';
     }
-    else if (kare == 6 && k6 == '6')
+    else if (kare == 6 && k6 == ' ')
     {
         k6 = 'O';
     }
-    else if (kare == 7 && k7 == '7')
+    else if (kare == 7 && k7 == ' ')
     {
         k7 = 'O';
     }
-    else if (kare == 8 && k8 == '8')
+    else if (kare == 8 && k8 == ' ')
     {
         k8 = 'O';
     }
-    else if (kare == 9 && k9 == '9')
+    else if (kare == 9 && k9 == ' ')
     {
         k9 = 'O';
     }
@@ -349,39 +350,39 @@ int main(void)
     {
         printf("Gecersiz kare");
     }
-    else if (kare == 1 && k1 == '1')
+    else if (kare == 1 && k1 == ' ')
     {
         k1 = 'X';
     }
-    else if (kare == 2 && k2 == '2')
+    else if (kare == 2 && k2 == ' ')
     {
         k2 = 'X';
     }
-    else if (kare == 3 && k3 == '3')
+    else if (kare == 3 && k3 == ' ')
     {
         k3 = 'X';
     }
-    else if (kare == 4 && k4 == '4')
+    else if (kare == 4 && k4 == ' ')
     {
         k4 = 'X';
     }
-    else if (kare == 5 && k5 == '5')
+    else if (kare == 5 && k5 == ' ')
     {
         k5 = 'X';
     }
-    else if (kare == 6 && k6 == '6')
+    else if (kare == 6 && k6 == ' ')
     {
         k6 = 'X';
     }
-    else if (kare == 7 && k7 == '7')
+    else if (kare == 7 && k7 == ' ')
     {
         k7 = 'X';
     }
-    else if (kare == 8 && k8 == '8')
+    else if (kare == 8 && k8 == ' ')
     {
         k8 = 'X';
     }
-    else if (kare == 9 && k9 == '9')
+    else if (kare == 9 && k9 == ' ')
     {
         k9 = 'X';
     }
@@ -408,39 +409,39 @@ int main(void)
     {
         printf("Gecersiz kare");
     }
-    else if (kare == 1 && k1 == '1')
+    else if (kare == 1 && k1 == ' ')
     {
         k1 = 'O';
     }
-    else if (kare == 2 && k2 == '2')
+    else if (kare == 2 && k2 == ' ')
     {
         k2 = 'O';
     }
-    else if (kare == 3 && k3 == '3')
+    else if (kare == 3 && k3 == ' ')
     {
         k3 = 'O';
     }
-    else if (kare == 4 && k4 == '4')
+    else if (kare == 4 && k4 == ' ')
     {
         k4 = 'O';
     }
-    else if (kare == 5 && k5 == '5')
+    else if (kare == 5 && k5 == ' ')
     {
         k5 = 'O';
     }
-    else if (kare == 6 && k6 == '6')
+    else if (kare == 6 && k6 == ' ')
     {
         k6 = 'O';
     }
-    else if (kare == 7 && k7 == '7')
+    else if (kare == 7 && k7 == ' ')
     {
         k7 = 'O';
     }
-    else if (kare == 8 && k8 == '8')
+    else if (kare == 8 && k8 == ' ')
     {
         k8 = 'O';
     }
-    else if (kare == 9 && k9 == '9')
+    else if (kare == 9 && k9 == ' ')
     {
         k9 = 'O';
     }
@@ -467,39 +468,39 @@ int main(void)
     {
         printf("Gecersiz kare");
     }
-    else if (kare == 1 && k1 == '1')
+    else if (kare == 1 && k1 == ' ')
     {
         k1 = 'X';
     }
-    else if (kare == 2 && k2 == '2')
+    else if (kare == 2 && k2 == ' ')
     {
         k2 = 'X';
     }
-    else if (kare == 3 && k3 == '3')
+    else if (kare == 3 && k3 == ' ')
     {
         k3 = 'X';
     }
-    else if (kare == 4 && k4 == '4')
+    else if (kare == 4 && k4 == ' ')
     {
         k4 = 'X';
     }
-    else if (kare == 5 && k5 == '5')
+    else if (kare == 5 && k5 == ' ')
     {
         k5 = 'X';
     }
-    else if (kare == 6 && k6 == '6')
+    else if (kare == 6 && k6 == ' ')
     {
         k6 = 'X';
     }
-    else if (kare == 7 && k7 == '7')
+    else if (kare == 7 && k7 == ' ')
     {
         k7 = 'X';
     }
-    else if (kare == 8 && k8 == '8')
+    else if (kare == 8 && k8 == ' ')
     {
         k8 = 'X';
     }
-    else if (kare == 9 && k9 == '9')
+    else if (kare == 9 && k9 == ' ')
     {
         k9 = 'X';
     }
